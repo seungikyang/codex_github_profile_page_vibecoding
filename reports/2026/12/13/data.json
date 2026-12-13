@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 00:15:13",
+  "generated_at": "2026-12-13 23:01:47",
   "generated_date": "2026-12-13",
   "sections": [
     {
@@ -98,7 +98,7 @@
           "change": -2.2100830078125,
           "change_rate": -0.1666842357958194,
           "direction": "down",
-          "data_date": "2026-12-12",
+          "data_date": "2026-12-13",
           "display_value": "1,323.70 ▼ 0.17%",
           "error": null
         },
@@ -110,7 +110,7 @@
           "change": -0.0019001960754394531,
           "change_rate": -0.028454141812729476,
           "direction": "down",
-          "data_date": "2026-12-12",
+          "data_date": "2026-12-13",
           "display_value": "6.6762 ▼ 0.03%",
           "error": null
         }
@@ -135,13 +135,13 @@
         {
           "name": "은",
           "symbol": "SI=F",
-          "value": 43.29199981689453,
+          "value": 43.68199920654297,
           "previous_value": 43.90299987792969,
-          "change": -0.6110000610351562,
-          "change_rate": -1.3917045822244822,
+          "change": -0.22100067138671875,
+          "change_rate": -0.5033839874295633,
           "direction": "down",
           "data_date": "2026-12-11",
-          "display_value": "43.29 ▼ 1.39%",
+          "display_value": "43.68 ▼ 0.50%",
           "error": null
         },
         {
