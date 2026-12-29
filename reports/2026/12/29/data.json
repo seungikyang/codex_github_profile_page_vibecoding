@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-29 16:50:42",
+  "generated_date": "2026-12-29",
+  "sections": [
+    {
+      "title": "국내",
+      "layout": "grid",
+      "items": [
+        {
+          "name": "코스피",
+          "symbol": "KS11",
+          "value": 5238.44,
+          "previous_value": 5139.09,
+          "change": 99.34999999999945,
+          "change_rate": 1.9332216404071432,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "5,238.44 ▲ 1.93%",
+          "error": null
+        },
+        {
+          "name": "코스닥",
+          "symbol": "KQ11",
+          "value": 761.8,
+          "previous_value": 737.7,
+          "change": 24.09999999999991,
+          "change_rate": 3.2669106682933315,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "761.80 ▲ 3.27%",
+          "error": null
+        }
+      ]
+    },
+    {
+      "title": "해외",
+      "layout": "grid",
+      "items": [
+        {
+          "name": "다우 산업",
+          "symbol": "DJI",
+          "value": 50481.921875,
+          "previous_value": 50539.1484375,
+          "change": -57.2265625,
+          "change_rate": -0.11323214630489883,
+          "direction": "down",
+          "data_date": "2026-12-28",
+          "display_value": "50,481.92 ▼ 0.11%",
+          "error": null
+        },
+        {
+          "name": "나스닥 종합",
+          "symbol": "IXIC",
+          "value": 25090.630859375,
+          "previous_value": 25187.150390625,
+          "change": -96.51953125,
+          "change_rate": -0.38320941334405934,
+          "direction": "down",
+          "data_date": "2026-12-28",
+          "display_value": "25,090.63 ▼ 0.38%",
+          "error": null
+        },
+        {
+          "name": "S&P 500",
+          "symbol": "US500",
+          "value": 7418.97021484375,
+          "previous_value": 7430.93017578125,
+          "change": -11.9599609375,
+          "change_rate": -0.16094836924292039,
+          "direction": "down",
+          "data_date": "2026-12-28",
+          "display_value": "7,418.97 ▼ 0.16%",
+          "error": null
+        },
+        {
+          "name": "니케이225",
+          "symbol": "N225",
+          "value": 60755.80859375,
+          "previous_value": 59947.26953125,
+          "change": 808.5390625,
+          "change_rate": 1.3487504415501619,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "60,755.81 ▲ 1.35%",
+          "error": null
+        }
+      ]
+    },
+    {
+      "title": "환율",
+      "layout": "grid",
+      "items": [
+        {
+          "name": "원/달러",
+          "symbol": "USD/KRW",
+          "value": 1329.0899658203125,
+          "previous_value": 1333.25,
+          "change": -4.1600341796875,
+          "change_rate": -0.31202206485561595,
+          "direction": "down",
+          "data_date": "2026-12-29",
+          "display_value": "1,329.09 ▼ 0.31%",
+          "error": null
+        },
+        {
+          "name": "중국 위안/달러",
+          "symbol": "USD/CNY",
+          "value": 6.672599792480469,
+          "previous_value": 6.7052001953125,
+          "change": -0.03260040283203125,
+          "change_rate": -0.4861958164175572,
+          "direction": "down",
+          "data_date": "2026-12-29",
+          "display_value": "6.6726 ▼ 0.49%",
+          "error": null
+        }
+      ]
+    },
+    {
+      "title": "상품",
+      "layout": "table",
+      "items": [
+        {
+          "name": "금",
+          "symbol": "GC=F",
+          "value": 3627.800048828125,
+          "previous_value": 3603.10009765625,
+          "change": 24.699951171875,
+          "change_rate": 0.685519427782255,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "3,627.80 ▲ 0.69%",
+          "error": null
+        },
+        {
+          "name": "은",
+          "symbol": "SI=F",
+          "value": 42.77000045776367,
+          "previous_value": 41.553001403808594,
+          "change": 1.2169990539550781,
+          "change_rate": 2.928787362742785,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "42.77 ▲ 2.93%",
+          "error": null
+        },
+        {
+          "name": "WTI",
+          "symbol": "CL=F",
+          "value": 80.37999725341797,
+          "previous_value": 79.88999938964844,
+          "change": 0.48999786376953125,
+          "change_rate": 0.6133406778233392,
+          "direction": "up",
+          "data_date": "2026-12-29",
+          "display_value": "80.38 ▲ 0.61%",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
